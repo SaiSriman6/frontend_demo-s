@@ -1,0 +1,17 @@
+h1{
+    text-align: center;
+}
+ #images {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 40px;
+}
+
+ #images img {
+    width: 250px;
+    height: 180px; 
+}
+div{
+    padding: 20px;
+}

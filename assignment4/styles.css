@@ -1,0 +1,27 @@
+img{
+  float: left;
+  width: 200px;
+  margin-right: 20px;
+}
+body{
+    background-color: rgb(210, 210, 110);
+}
+#main{
+    margin: auto;
+    text-align: center;
+    padding: 30px;
+    
+    
+}
+#content{
+    text-align: left;
+    
+}
+div{
+    margin: auto;
+    text-align: left;
+    padding: 30px;
+}
+a{
+    padding-left: 20px;
+}

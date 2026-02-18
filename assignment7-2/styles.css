@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.navbar nav a{
+    margin-left: 20px;
+    text-decoration: none;
+}
+.main{
+    background-color: peachpuff;
+    padding: 60px 20px;
+    text-align: center;
+}
+img{
+    margin-bottom: 10px;
+}
+.content{
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+}
+.card{
+    flex: 1;
+}
+.card1{
+    text-align: center;
+}
+h2{
+    margin-bottom: 15px;
+}
+p{
+    margin-bottom: 15px;
+}
+
+@media screen and (max-width: 768px){
+    .navbar{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .content{
+        flex-direction: column;
+        padding: 20px;
+    }
+    .card{
+        text-align: center;
+    }
+}

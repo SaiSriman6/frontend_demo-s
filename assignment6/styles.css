@@ -1,0 +1,48 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+font-family: "Segoe UI", Arial, sans-serif;
+}
+div{
+    margin: 100px 100px;
+}
+div h1{
+    margin-bottom: 10px;
+}
+div button{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.row{
+   display: flex;
+   justify-content: space-between;
+}
+.card{
+    max-width:300px;
+}
+.card p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.card button{
+    background-color: grey;
+}
+.company{
+    margin-left: 100px;
+}
+
+@media screen and (max-width:630px){
+    .row{
+        flex-direction: column;
+    }
+    .card{
+        margin-bottom: 5px;
+    }
+    
+}
